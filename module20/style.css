@@ -70,3 +70,116 @@ nav ul li.active{
     text-transform: uppercase;
     font-weight:bold ;
 }
+#section-3{
+    background-color: #4023be;
+    color: white;
+    padding: 0px;
+    margin: 0;
+
+}
+.services-box{
+    margin-top: 80px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+    padding-bottom: 100px;
+
+}
+.service{
+    width: 24%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.service h3{
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 60px;
+    text-transform: uppercase;
+}
+.contact-form{
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.container{
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.form-row{
+    display: flex;
+}
+.title-box .line{
+    width: 87px;
+    height: 4px;
+    background-color: rgba(0, 0, 0, 0.027);
+    margin-left: auto;
+    margin-right: auto; 
+}
+input[type="text"],input[type="email"],textarea{
+    width: 100%;
+    font-family: "Tittillium web", sans-serif;
+    color: white;
+    font-size: 18px;
+    margin: 16px;
+    border-radius: 5px;
+    padding-left: 26px;
+    border: none;
+}
+input[type="text"],input[type="email"]{
+    width: 46%;
+    height: 56px;
+}  
+.service p{
+    font-size: 16px;
+    line-height: 26px;
+}
+textarea{
+    height: 200px;
+    width: 100%;
+    padding-top: 24px;
+}
+input[type="submit"]{
+    background-color: #d87838;
+    font-size: 18px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    margin-top: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    border: none;
+}
+.big-button{
+    color: white;
+    padding: 25px 85px;
+}   
+footer{
+    background-color: #433849;
+
+}
+.footer-links{
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 945px;
+}
+footer ul{
+    margin: 0px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    display: flex;
+}
+footer ul li{
+    display: inline-block;
+    padding: 10px 20px 10px 20px;
+}
+.footer-links ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+}header img{
+    width: 117px;
+    height: 37px;
+}
