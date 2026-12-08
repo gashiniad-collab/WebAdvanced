@@ -1,0 +1,518 @@
+/* basic page styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+/* header and navigation */
+header {
+    padding: 55px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#identification {
+    margin: 0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    padding: 10px 16px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li.active {
+    background-color: #643a79;
+    border-radius: 5px;
+}
+
+/* main heading section */
+#section-1 {
+    background-color: #87509c;
+    height: 600px;
+}
+
+.main-heading {
+    text-align: center;
+    margin-top: 148px;
+}
+
+.main-heading h1 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.main-heading p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.main-heading a {
+    text-decoration: none;
+    color: white;
+    background-color: #d87838;
+    font-size: 18px;
+    border-radius: 5px;
+    padding: 25px 85px;
+}
+
+/* section title styles */
+.title-box {
+    text-align: center;
+    max-width: 609px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title-box h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-top: 100px;
+    font-size: 40px;
+}
+
+.title-box .line {
+    width: 87px;
+    height: 4px;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* work and service boxes */
+#section-2 {
+    background-color: #40aec2;
+    min-height: 745px;
+    color: white;
+}
+
+.services-box {
+    margin-top: 80px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+    padding-bottom: 100px;
+}
+
+.service {
+    width: 24%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.service h3 {
+    font-size: 24px;
+}
+
+.service p {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+/* code examples section */
+#section-3 {
+    background-color: #4023be;
+    color: white;
+    padding-bottom: 100px;
+}
+
+.code-list {
+    max-width: 800px;
+    margin: 40px auto 80px;
+}
+
+.code-example {
+    margin: 25px 10px;
+    padding: 20px;
+    background-color: #ffffff;
+    color: black;
+    border: 2px solid lightblue;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.code-example h3 {
+    margin-top: 0;
+    color: rgb(100, 27, 27);
+}
+
+.code-example p {
+    margin: 5px 0;
+    padding: 8px;
+    background-color: #eeeeee;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    color: black;
+}
+
+.code-result {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #dff3ff;
+    color: black;
+    border: 1px solid lightblue;
+}
+
+.code-result ul {
+    margin: 0;
+    padding-left: 25px;
+}
+
+.code-result header,
+.code-result section,
+.code-result footer {
+    margin: 5px;
+    padding: 8px;
+    background-color: lightblue;
+}
+
+.code-result img {
+    width: 100px;
+    height: 100px;
+}
+
+.css-text {
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+.css-box {
+    margin: 10px;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.css-position {
+    position: relative;
+    left: 20px;
+    top: 10px;
+}
+
+.css-flex {
+    display: flex;
+    justify-content: space-around;
+}
+
+.css-flex div,
+.css-flex-center div,
+.css-columns div,
+.css-wrap div,
+.css-responsive div {
+    margin: 5px;
+    padding: 10px;
+    background-color: lightblue;
+}
+
+.css-flex-center {
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.css-columns {
+    display: flex;
+}
+
+.css-columns div {
+    width: 30%;
+}
+
+.hover-example {
+    display: inline-block;
+    padding: 10px;
+    background-color: lightblue;
+    color: black;
+    text-decoration: none;
+}
+
+.hover-example:hover {
+    color: white;
+    background-color: blue;
+}
+
+.css-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.css-wrap div {
+    width: 40%;
+}
+
+.code-result form input,
+.code-result form textarea {
+    width: 90%;
+    margin: 5px;
+    padding: 8px;
+}
+
+.code-result form textarea {
+    height: 60px;
+}
+
+.css-responsive {
+    display: flex;
+}
+
+.css-responsive div {
+    width: 30%;
+}
+
+/* combined final showcase */
+#final-showcase {
+    background-color: #ffffff;
+    color: black;
+    padding-bottom: 80px;
+}
+
+.showcase-box {
+    width: 90%;
+    margin: 50px auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.showcase-card {
+    width: 40%;
+    min-height: 220px;
+    margin: 15px;
+    padding: 20px;
+    background-color: #eeeeee;
+    border: 2px solid #87509c;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.showcase-card h3 {
+    margin-top: 0;
+}
+
+.showcase-heading h1 {
+    color: #87509c;
+    font-size: 40px;
+}
+
+.showcase-heading h2 {
+    color: #40aec2;
+    font-size: 28px;
+}
+
+.showcase-links a {
+    display: block;
+    width: 120px;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: #87509c;
+    color: white;
+    text-decoration: none;
+}
+
+.showcase-list ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.showcase-flex-row,
+.showcase-responsive-row {
+    display: flex;
+    justify-content: space-around;
+}
+
+.showcase-flex-row div,
+.showcase-responsive-row div {
+    width: 25%;
+    margin: 5px;
+    padding: 20px 5px;
+    background-color: lightblue;
+}
+
+.showcase-form form input,
+.showcase-form form textarea {
+    width: 90%;
+    margin: 5px;
+    padding: 8px;
+}
+
+.showcase-form form textarea {
+    height: 60px;
+}
+
+.showcase-form form input[type="submit"] {
+    width: 50%;
+    background-color: #d87838;
+    color: white;
+    border: none;
+}
+
+.showcase-colors div {
+    margin: 8px;
+    padding: 12px;
+    color: white;
+}
+
+.color-one {
+    background-color: #87509c;
+}
+
+.color-two {
+    background-color: #40aec2;
+}
+
+.color-three {
+    background-color: #d87838;
+}
+
+.showcase-size div {
+    margin: 8px auto;
+    padding: 5px;
+    background-color: lightblue;
+}
+
+.size-small {
+    width: 30%;
+}
+
+.size-medium {
+    width: 50%;
+}
+
+.size-large {
+    width: 70%;
+}
+
+/* contact page top links */
+.top-links {
+    text-align: center;
+    padding: 10px;
+}
+
+.top-links ul {
+    margin: 0;
+    padding: 0;
+}
+
+.top-links li {
+    display: inline-block;
+    margin: 5px;
+}
+
+.top-links a {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: lightblue;
+    color: black;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.top-links a:hover {
+    background-color: #d87838;
+    color: white;
+}
+
+/* module 16 gallery example */
+.gallery-result {
+    display: flex;
+    justify-content: center;
+}
+
+.gallery-box {
+    width: 180px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    text-align: center;
+}
+
+.gallery-box:hover {
+    border: 1px solid red;
+}
+
+.gallery-image {
+    padding: 40px 10px;
+    background-color: lightblue;
+}
+
+.gallery-box p {
+    margin: 0;
+    padding: 15px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* responsive layout */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 5px;
+    }
+
+    #section-1 {
+        height: auto;
+        padding-bottom: 100px;
+    }
+
+    .main-heading {
+        margin-top: 80px;
+        padding: 0 20px;
+    }
+
+    .main-heading a {
+        padding: 20px 40px;
+    }
+
+    .services-box,
+    .form-row,
+    .showcase-flex-row,
+    .showcase-responsive-row,
+    .gallery-result {
+        flex-direction: column;
+    }
+
+    .service,
+    .showcase-card {
+        width: 90%;
+    }
+
+    .showcase-flex-row div,
+    .showcase-responsive-row div {
+        width: 90%;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+        width: 100%;
+    }
+}
