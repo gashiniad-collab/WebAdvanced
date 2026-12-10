@@ -7,7 +7,7 @@
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
-    <section id="contact-section">
+    <section id="contact-section" class="inner-hero">
         <div class="container">
             <header>
                 <p id="identification">final project</p>
@@ -29,29 +29,145 @@
                 </ul>
             </nav>
 
-            <div class="title-box">
+            <div class="title-box contact-title">
+                <span class="hero-label">let's connect</span>
                 <h2>contact us</h2>
                 <div class="line"></div>
-                <p>send us a message and we will get back to you.</p>
+                <p>Have a question about HTML, CSS, or this project? Send a message below.</p>
             </div>
+        </div>
+    </section>
 
-            <div id="contact-form">
+    <section class="contact-info-section">
+        <div class="contact-wrap">
+            <article class="contact-info-card">
+                <div class="contact-icon">&#9993;</div>
+                <h3>email</h3>
+                <p>example@email.com</p>
+                <span>for project questions</span>
+            </article>
+
+            <article class="contact-info-card">
+                <div class="contact-icon">&#9742;</div>
+                <h3>phone</h3>
+                <p>(123) 456-7890</p>
+                <span>available weekdays</span>
+            </article>
+
+            <article class="contact-info-card">
+                <div class="contact-icon">&#9679;</div>
+                <h3>location</h3>
+                <p>web development class</p>
+                <span>working online</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact-main-section">
+        <div class="contact-layout">
+            <aside class="contact-copy">
+                <span class="section-kicker">send a message</span>
+                <h2>tell me what you think</h2>
+                <div class="line left-line"></div>
+                <p>This form demonstrates HTML form elements, CSS spacing, flexbox rows, colors, borders, and responsive layout.</p>
+
+                <ul class="contact-checklist">
+                    <li>Include your name</li>
+                    <li>Enter a valid email address</li>
+                    <li>Describe your question</li>
+                    <li>Use the send button when finished</li>
+                </ul>
+
+                <div class="quick-note">
+                    <strong>quick tip</strong>
+                    <p>Complete both input fields and add a detailed message so the form is easy to understand.</p>
+                </div>
+            </aside>
+
+            <div id="contact-form" class="contact-form-card">
+                <div class="form-heading">
+                    <h3>project message</h3>
+                    <p>all fields are required</p>
+                </div>
+
                 <form>
                     <div class="form-row">
-                        <input type="text" name="name" placeholder="your name">
-                        <input type="email" name="email" placeholder="your email">
+                        <label>
+                            <span>your name</span>
+                            <input type="text" name="name" placeholder="enter your name" required>
+                        </label>
+
+                        <label>
+                            <span>your email</span>
+                            <input type="email" name="email" placeholder="enter your email" required>
+                        </label>
                     </div>
 
-                    <div class="form-row">
-                        <textarea name="message" placeholder="your message"></textarea>
-                    </div>
+                    <label>
+                        <span>subject</span>
+                        <input type="text" name="subject" placeholder="what is this about?">
+                    </label>
 
-                    <div class="form-row">
+                    <label>
+                        <span>your message</span>
+                        <textarea name="message" placeholder="write your message here..." required></textarea>
+                    </label>
+
+                    <div class="form-row submit-row">
                         <input type="submit" class="big-button" value="send message">
                     </div>
                 </form>
             </div>
         </div>
     </section>
+
+    <section class="contact-faq">
+        <div class="story-wrap">
+            <div class="story-heading centered-heading">
+                <span class="section-kicker">common questions</span>
+                <h2>before you send a message</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="faq-grid">
+                <article>
+                    <h3>what can i ask?</h3>
+                    <p>You can ask about HTML, CSS, responsive design, flexbox, or how the example sections were created.</p>
+                </article>
+
+                <article>
+                    <h3>do i need to fill every field?</h3>
+                    <p>For this demonstration, the name, email, and message fields should be completed before sending.</p>
+                </article>
+
+                <article>
+                    <h3>how does the form look on phones?</h3>
+                    <p>Media queries stack the input fields and buttons into a single-column layout on smaller screens.</p>
+                </article>
+
+                <article>
+                    <h3>where can i review the project?</h3>
+                    <p>Use the navigation to return to the home page, read the about page, or view code examples.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-callout contact-callout">
+        <div>
+            <span class="section-kicker light-kicker">keep exploring</span>
+            <h2>there is more to see</h2>
+            <p>Explore the code showcase or learn more about the modules used.</p>
+            <div class="callout-links">
+                <a href="index.html#section-3">code showcase</a>
+                <a href="about.html">about the project</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>web advanced final project</p>
+        <p>html • css • forms • responsive design</p>
+    </footer>
 </body>
 </html>
