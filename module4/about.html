@@ -3,9 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>about</title>
+    <title>About — Link Lab</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>about page</h1>
+    <div class="site-shell">
+        <div class="wrap">
+            <header class="site-header">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">&lt;/&gt;</span>
+                    <span>Link Lab <span class="brand-unit">/ 04</span></span>
+                </a>
+                <nav class="site-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                </nav>
+            </header>
+
+            <main>
+                <section class="hero">
+                    <div class="hero-content">
+                        <span class="eyebrow">A tiny page with big connections</span>
+                        <h1>The web is built on <span>links.</span></h1>
+                        <p class="hero-copy">This little page is part of my HTML journey. It explores one of the web’s simplest superpowers: connecting ideas, pages, and people with a click.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="index.html#heading-1">Explore the lesson <span>↗</span></a>
+                            <a class="button button-secondary" href="https://shkolladigjitale.com" target="_blank">Visit Digital School <span>↗</span></a>
+                        </div>
+                    </div>
+
+                    <div class="preview-window">
+                        <div class="window-top">
+                            <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
+                            <span class="window-title">links.html</span>
+                        </div>
+                        <div class="link-demo">
+                            <span class="link-demo-label">Three ways to move around the web</span>
+                            <a class="demo-link" href="index.html"><span>Back to the lesson</span><span>↗</span></a>
+                            <a class="demo-link" href="#link-types"><span>Jump to this page section</span><span>↓</span></a>
+                            <a class="demo-link" href="https://shkolladigjitale.com" target="_blank"><span>Open an external website</span><span>↗</span></a>
+                            <p class="demo-caption">The anchor element: <span class="code-word">&lt;a href="..."&gt;</span></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section" id="link-types">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">The basics, made useful</span>
+                            <h2>One tag. A whole lot of places to go.</h2>
+                        </div>
+                        <p>Links are more than underlined words. They’re the paths that make a collection of pages feel like one connected experience.</p>
+                    </div>
+
+                    <div class="card-grid">
+                        <div class="info-card">
+                            <span class="card-number">01 / PAGE TO PAGE</span>
+                            <h3>Move between pages</h3>
+                            <p>A relative link such as <span class="code-word">about.html</span> points to another page in this same project.</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="card-number">02 / SECTION TO SECTION</span>
+                            <h3>Jump to a detail</h3>
+                            <p>Give a section an <span class="code-word">id</span>, then link to it with a fragment like <span class="code-word">#link-types</span>.</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="card-number">03 / OUT TO THE WEB</span>
+                            <h3>Connect beyond the site</h3>
+                            <p>A full web address can take visitors to another site. This demo opens the school website in a new tab.</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="page-footer">
+                <span>HTML practice · Module 04</span>
+                <span>Made one link at a time ✳</span>
+            </footer>
+        </div>
+    </div>
 </body>
 </html>

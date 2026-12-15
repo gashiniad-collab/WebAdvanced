@@ -121,6 +121,53 @@
         </div>
     </section>
 
+    <section class="code-lab-section contact-code-lab">
+        <div class="code-lab-wrap">
+            <div class="code-lab-heading">
+                <span class="section-kicker light-kicker">under the hood</span>
+                <h2>how the form comes together</h2>
+                <div class="line"></div>
+                <p>These are the essential pieces behind a clear, usable contact form.</p>
+            </div>
+
+            <div class="code-lab-grid">
+                <article class="code-lab-card">
+                    <span class="code-tag">HTML · input</span>
+                    <h3>Ask for an email</h3>
+                    <pre><code>&lt;label&gt;
+  Your email
+  &lt;input type="email"
+    required&gt;
+&lt;/label&gt;</code></pre>
+                    <div class="lab-preview"><label class="preview-label">Your email<input type="email" placeholder="you@example.com" disabled></label></div>
+                </article>
+
+                <article class="code-lab-card">
+                    <span class="code-tag">HTML · message</span>
+                    <h3>Leave room to write</h3>
+                    <pre><code>&lt;label&gt;
+  Your message
+  &lt;textarea
+    rows="3"&gt;
+  &lt;/textarea&gt;
+&lt;/label&gt;</code></pre>
+                    <div class="lab-preview"><label class="preview-label">Your message<textarea rows="2" placeholder="Share your thoughts…" disabled></textarea></label></div>
+                </article>
+
+                <article class="code-lab-card">
+                    <span class="code-tag">CSS · focus state</span>
+                    <h3>Show where you are</h3>
+                    <pre><code>input:focus {
+  outline: 3px solid
+    rgba(64, 174, 194, .3);
+  border-color: #40aec2;
+}</code></pre>
+                    <div class="lab-preview focus-preview"><label class="preview-label">Focused field<input type="text" value="Ready to type" disabled></label></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <section class="contact-faq">
         <div class="story-wrap">
             <div class="story-heading centered-heading">
